@@ -6,4 +6,4 @@ Connect HTML, React, Vue, Angular, Next.js, ASP.NET, or any other frontend to yo
 
 In this Wiki, you will find:
 
-1. the Frontend Integration Documentation
+1. [Front-end Integration Documentation](https://github.com/vince7488/website-mail-to-you/wiki/Frontend-integration-documentation)
