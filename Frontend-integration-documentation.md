@@ -419,7 +419,7 @@ export class ContactFormComponent {
 
 Configure `HttpClient` according to the Angular version, using `provideHttpClient()` where required.
 
-### Static Next.js
+## Static Next.js
 
 Keep the page as a Server Component and isolate the interactive form in a small Client Component.
 
